@@ -1,115 +1,114 @@
+* {
+  margin: 0;
+}
+
 body {
   background-image: linear-gradient(to bottom, #001f3f, #007bff);
+  margin: 0;
   min-height: 100vh;
-  margin: 0;
 }
 
-h1 {
-  font-family: "Black Ops One", system-ui;
-  font-weight: 500;
-  font-style: normal;
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  background-color: lightgray;
+  list-style: none;
+  margin: 0;
+  padding: 0px;
+  display: flex;
+}
+
+li {
+  color: rgb(46, 46, 46);
+  padding: .5rem .1rem;
+  flex-grow: 0;
   text-align: center;
-  margin-right: 20%;
-  margin-left: 20%;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out, transform 0.2s ease;
+}
+
+ul {
+  display: flex;  
+  justify-content: stretch;
+}
+
+li:hover {
+  background-color: rgb(46, 46, 46);
+  color: white;
+  transform: scale(1);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+aside { 
+  background-color: aqua;
+}
+
+main {
+  background-color: orange;
+}
+
+footer {
+  background-color: greenyellow;
+}
+
+.contenedor-general {
+  display: flex;
+  flex-direction: column;
   margin-top: 20px;
-  margin-bottom: 5px;
-  color: white;
 }
 
-#profile-image {
-  width: 35%;
-  display: inline-block;
-  vertical-align: middle;
-  border-radius: 5px;
-  border: 2px solid rgb(218, 214, 214);
+.contenedor-central{
+  display: flex;
+  flex: 1;
 }
 
-.targeta {
-  background-color: black;
-  background-image: linear-gradient(to right, #000000, #4b4a4a);
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-  padding: 10px;
-  margin: 10px auto;
-  margin-top: 2px;
-  max-width: 400px;
+.contenedor-central > aside {
+  flex-basis: 30rem;
 }
 
-p,h3,h4 {
-  font-family:"Black Ops One", system-ui;
-  font-weight: 200;
-  font-style: normal;
-  display: block;
-  color: black;
-  margin-block-start: 2em;
-  margin-block-end: 2em;
-  margin-inline-start: 8px;
-  margin-inline-end: 8px;
-  font-weight: bold;
-  unicode-bidi: isolate;
-  margin: 5px 0;
+@media (width < 1024px) {
+  li {
+    flex-grow: 1;
+  }
+
+  .contenedor-columnas {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
-#boton-instagram {
-  border-style: solid;
-  border: 3px groove #c82d61;
-  background-color: #E1306C;
-  color: white;
-  border-radius: 5px;
-  padding: 8px;
-  cursor: pointer;
+@media (width < 480px) {
+  ul {
+    flex-direction: column;
+  }
 
+  .contenedor-central{
+  flex-direction: column-reverse;
+  }
+
+  .contenedor-central > aside {
+    flex-basis: auto;
+  }
+
+  .contenedor-central > main {
+    flex-grow: 1;
+  }
+
+  .contenedor-columnas {
+    grid-template-columns: 1fr;
+  }
 }
 
-#boton-github {
-  background-color: #333;
-  color: white;
-  border-radius: 5px;
-  padding: 8px;
-  cursor: pointer;
+.contenedor-columnas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
 }
 
-.informacion {
-  color: black;
-  width: 55%;
-  display: inline-block;
-  vertical-align: middle;
-  padding: 5px;
-  box-sizing: border-box;
-}
-
-.contenido {
+.contenedor-columnas > * {
   background-color: white;
-  background-image: linear-gradient(to left, #a09c9c, #ffffff);
-  margin: 0;
-  border-radius: 5px;
-  padding: 5px;
+
 }
 
-.fila-red {
-  display: inline-block;
-  margin: 4px 0;
-  text-align: left;
-  padding-left: 4px;
-}
-
-#instagram {
-  display: inline-block;
-  vertical-align: middle;
-  width: 50px;
-  border-radius: 5px;
-  margin-right: 3px;
-}
-
-#github {
-  display: inline-block;
-  vertical-align: middle;
-  width: 40px;
-  border-radius: 5px;
-  margin-right: 8px;
-}
-
-.fila-red a {
-  display: inline-block;
-  vertical-align: middle;
-}
