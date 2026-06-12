@@ -1,0 +1,115 @@
+body {
+  background-image: linear-gradient(to bottom, #001f3f, #007bff);
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1 {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 500;
+  font-style: normal;
+  text-align: center;
+  margin-right: 20%;
+  margin-left: 20%;
+  margin-top: 20px;
+  margin-bottom: 5px;
+  color: white;
+}
+
+#profile-image {
+  width: 35%;
+  display: inline-block;
+  vertical-align: middle;
+  border-radius: 5px;
+  border: 2px solid rgb(218, 214, 214);
+}
+
+.targeta {
+  background-color: black;
+  background-image: linear-gradient(to right, #000000, #4b4a4a);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  margin: 10px auto;
+  margin-top: 2px;
+  max-width: 400px;
+}
+
+p,h3,h4 {
+  font-family:"Black Ops One", system-ui;
+  font-weight: 200;
+  font-style: normal;
+  display: block;
+  color: black;
+  margin-block-start: 2em;
+  margin-block-end: 2em;
+  margin-inline-start: 8px;
+  margin-inline-end: 8px;
+  font-weight: bold;
+  unicode-bidi: isolate;
+  margin: 5px 0;
+}
+
+#boton-instagram {
+  border-style: solid;
+  border: 3px groove #c82d61;
+  background-color: #E1306C;
+  color: white;
+  border-radius: 5px;
+  padding: 8px;
+  cursor: pointer;
+
+}
+
+#boton-github {
+  background-color: #333;
+  color: white;
+  border-radius: 5px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.informacion {
+  color: black;
+  width: 55%;
+  display: inline-block;
+  vertical-align: middle;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.contenido {
+  background-color: white;
+  background-image: linear-gradient(to left, #a09c9c, #ffffff);
+  margin: 0;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.fila-red {
+  display: inline-block;
+  margin: 4px 0;
+  text-align: left;
+  padding-left: 4px;
+}
+
+#instagram {
+  display: inline-block;
+  vertical-align: middle;
+  width: 50px;
+  border-radius: 5px;
+  margin-right: 3px;
+}
+
+#github {
+  display: inline-block;
+  vertical-align: middle;
+  width: 40px;
+  border-radius: 5px;
+  margin-right: 8px;
+}
+
+.fila-red a {
+  display: inline-block;
+  vertical-align: middle;
+}
